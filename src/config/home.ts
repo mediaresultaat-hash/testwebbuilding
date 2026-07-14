@@ -1,7 +1,7 @@
 export const homeContent = {
   hero: {
     eyebrow: "Tasting Counter - Twelve Seats",
-    title: ["We cook", "with the dark", "and a little fire."],
+    title: ["Als je dit leest, ben je een mooie vent!"],
     body: "Ombra is a counter for twelve, hidden behind an unmarked door in the old quarter. One menu. One season. One fire at the centre of the room.",
     action: "Reserve a seat",
   },
